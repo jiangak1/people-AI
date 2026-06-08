@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #6C5CE7;
+  --color-brand-light: #A29BFE;
+  --color-brand-dark: #8E44AD;
+  --color-brand-50: #EEF2FF;
+  --color-brand-100: #D4C4FF;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #F8FAFC;
+  color: #1E293B;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+}
+
+.sidebar-item {
+  transition: all 0.2s ease;
+}
+.sidebar-item:hover:not(.active-nav) {
+  background-color: #F1F5F9;
+}
+.active-nav {
+  background-color: #EEF2FF;
+  color: #6C5CE7;
+  border-left: 4px solid #6C5CE7;
+}
+
+.custom-scrollbar::-webkit-scrollbar { width: 4px; }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 10px; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.anim-spin { animation: spin-slow 1s linear infinite; }
